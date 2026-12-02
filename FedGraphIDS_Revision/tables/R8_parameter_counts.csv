@@ -1,0 +1,7 @@
+Variant,Parameters
+Full FedGraph-IDS classifier,838916
+"w/o graph (linear layers, same features/splits)",824836
+w/o node attention,836803
+w/o BiLSTM (linear projection instead),228611
+GraphSAGE only (2 layers),28482
+GAT baseline (2 layers),14786

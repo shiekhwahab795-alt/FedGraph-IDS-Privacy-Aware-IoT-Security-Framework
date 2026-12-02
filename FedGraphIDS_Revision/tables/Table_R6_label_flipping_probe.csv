@@ -1,0 +1,5 @@
+Condition,Protocol,Malicious clients,Test Acc (%),Test F1 (%),Test FPR (%),Test FNR (%),MCC
+"Clean clients, weighted mean (reference)",CIC-IoT-2023; 50 clients; 20 rounds; 30 local steps; seed 42; transductive; Dirichlet α=0.5; FedProx; Dirichlet α=0.5; FedProx,0,99.13333333333333,99.12628536864037,0.06,1.6733333333333333,0.9827945780609217
+"Clean clients, coordinate-wise median",CIC-IoT-2023; 50 clients; 20 rounds; 30 local steps; seed 42; transductive; Dirichlet α=0.5; FedProx; Dirichlet α=0.5; FedProx,0,98.81666666666666,98.80273852483896,0.02,2.3466666666666667,0.9765977037319582
+"20% label-flipping clients, weighted mean",CIC-IoT-2023; 50 clients; 20 rounds; 30 local steps; seed 42; transductive; Dirichlet α=0.5; FedProx; Dirichlet α=0.5; FedProx,10,98.95666666666668,98.94566645332974,0.0,2.0866666666666664,0.979346569000885
+"20% label-flipping clients, coordinate-wise median",CIC-IoT-2023; 50 clients; 20 rounds; 30 local steps; seed 42; transductive; Dirichlet α=0.5; FedProx; Dirichlet α=0.5; FedProx,10,98.87333333333333,98.8611859838275,0.06,2.1933333333333334,0.9776891705879232

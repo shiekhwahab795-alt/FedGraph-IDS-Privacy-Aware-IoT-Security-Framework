@@ -1,0 +1,27 @@
+Category,Parameter,Value
+Hardware,Device,Tesla T4
+Hardware,CPU cores / RAM,2 / 12.7 GB
+Software,Python / PyTorch / PyG,3.13.16 / 2.14.1+cu130 / 2.8.1
+Software,scikit-learn / NumPy / pandas,1.6.1 / 2.4.6 / 2.2.3
+Software,Federated framework,custom single-process PyTorch simulation (Flower not used)
+Data,Dataset,CIC-IoT-2023 only (BoT-IoT not used)
+Data,Sample,"200,000 records (100,000 benign / 100,000 attack), files part-00000…00017"
+Data,Split,"70/15/15 stratified: 140,000 / 30,000 / 30,000 (seed 42)"
+Data,Features,"46 numeric features, ±inf→NaN→training median, z-score fitted on training split"
+Graph,Edges,"directed, unweighted Euclidean kNN, k=10 (self-match discarded), labels not used"
+Model,Architecture,"2×GraphSAGE(mean)+LayerNorm, node attention, 2-layer BiLSTM (seq. length 1), temporal attention, residual fusion"
+Model,Hidden / embedding / dropout,128 / 64 / 0.3
+Model,Parameters,"838,916 (3.20 MiB fp32)"
+Optimisation,Optimizer,"AdamW, lr 0.001, weight decay 1e-05, betas (0.9, 0.999), eps 1e-08; state reset every round"
+Optimisation,Loss,class-weighted cross-entropy (+ FedProx proximal term on the client)
+Optimisation,Local work,30 full-batch optimizer steps per client per round (the '30 local epochs')
+Optimisation,Local gradient clipping,5.0
+Federated,Clients / participation / rounds,400 / 100% / 20
+Federated,Partition,class-wise Dirichlet α=0.5 over training nodes; induced client subgraphs
+Federated,FedProx μ,0.01
+Federated,Server aggregation,sample-count-weighted average
+Federated,Update clipping / Gaussian noise (primary),"disabled / disabled (sensitivity study only: C=1.0, σ∈{0.005,0.01,0.02})"
+Evaluation,Model used,global model after round 20 (no checkpoint selection)
+Evaluation,Metrics,"Accuracy, Precision, Recall, F1, FPR, Balanced Accuracy, MCC, ROC-AUC, PR-AUC; 95% Wilson intervals"
+Evaluation,Protocols,"transductive (manuscript) and inductive (unseen nodes, training-only neighbours)"
+Reproducibility,Seeds,"42 for sampling, split, partition and model initialisation"

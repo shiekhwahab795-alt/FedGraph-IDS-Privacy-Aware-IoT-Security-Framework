@@ -1,0 +1,10 @@
+Metric,Value,Protocol
+Accuracy,98.81%,"CIC-IoT-2023; 400 clients; Dirichlet α=0.5; 20 rounds; 30 local steps; μ=0.01; seed 42; transductive; held-out test n=30,000"
+Precision,99.88%,"CIC-IoT-2023; 400 clients; Dirichlet α=0.5; 20 rounds; 30 local steps; μ=0.01; seed 42; transductive; held-out test n=30,000"
+Recall,97.73%,"CIC-IoT-2023; 400 clients; Dirichlet α=0.5; 20 rounds; 30 local steps; μ=0.01; seed 42; transductive; held-out test n=30,000"
+F1,98.80%,"CIC-IoT-2023; 400 clients; Dirichlet α=0.5; 20 rounds; 30 local steps; μ=0.01; seed 42; transductive; held-out test n=30,000"
+Balanced Accuracy,98.81%,"CIC-IoT-2023; 400 clients; Dirichlet α=0.5; 20 rounds; 30 local steps; μ=0.01; seed 42; transductive; held-out test n=30,000"
+FPR,0.11%,"CIC-IoT-2023; 400 clients; Dirichlet α=0.5; 20 rounds; 30 local steps; μ=0.01; seed 42; transductive; held-out test n=30,000"
+ROC-AUC,99.65%,"CIC-IoT-2023; 400 clients; Dirichlet α=0.5; 20 rounds; 30 local steps; μ=0.01; seed 42; transductive; held-out test n=30,000"
+PR-AUC,99.75%,"CIC-IoT-2023; 400 clients; Dirichlet α=0.5; 20 rounds; 30 local steps; μ=0.01; seed 42; transductive; held-out test n=30,000"
+MCC,0.9764,"CIC-IoT-2023; 400 clients; Dirichlet α=0.5; 20 rounds; 30 local steps; μ=0.01; seed 42; transductive; held-out test n=30,000"

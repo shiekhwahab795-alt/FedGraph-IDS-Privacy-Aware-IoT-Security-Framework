@@ -1,0 +1,5 @@
+Setting,Protocol,Test Acc (%),Test F1 (%),Test FPR (%),Client↔aggregator payload/round (MiB),WAN fog↔cloud payload/round (MiB)
+"50 clients, flat aggregation (cloud only)",CIC-IoT-2023; 50 clients; 20 rounds; 30 local steps; seed 42; transductive; Dirichlet α=0.5; FedProx,99.13333333333333,99.12628536864037,0.06,320.02105712890625,320.02105712890625
+50 clients → 5 fog nodes → cloud,CIC-IoT-2023; 50 clients; 20 rounds; 30 local steps; seed 42; transductive; Dirichlet α=0.5; FedProx,99.13333333333333,99.12628536864037,0.06,320.02105712890625,32.002105712890625
+"400 clients, flat (computed)",CIC-IoT-2023; 400 clients; Dirichlet α=0.5; 20 rounds; 30 local steps; μ=0.01; seed 42,,,,2560.16845703125,2560.16845703125
+400 clients → 20 fog nodes → cloud (computed),CIC-IoT-2023; 400 clients; Dirichlet α=0.5; 20 rounds; 30 local steps; μ=0.01; seed 42,,,,2560.16845703125,128.0084228515625

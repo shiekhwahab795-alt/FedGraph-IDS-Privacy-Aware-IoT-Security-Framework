@@ -1,0 +1,4 @@
+Held-out family,Protocol,Training records removed,Test records of family,Detection when seen in training (%),Detection when never seen (%),Overall test F1 (%),Overall test FPR (%)
+Mirai,CIC-IoT-2023; 50 clients; 20 rounds; 30 local steps; seed 42; transductive; Dirichlet α=0.5; FedProx; Dirichlet α=0.5; FedProx,4074,824,99.87864077669903,99.87864077669903,99.11290322580645,0.08
+Recon,CIC-IoT-2023; 50 clients; 20 rounds; 30 local steps; seed 42; transductive; Dirichlet α=0.5; FedProx; Dirichlet α=0.5; FedProx,549,113,40.707964601769916,15.04424778761062,99.03480746594921,0.07333333333333333
+Spoofing,CIC-IoT-2023; 50 clients; 20 rounds; 30 local steps; seed 42; transductive; Dirichlet α=0.5; FedProx; Dirichlet α=0.5; FedProx,727,188,14.893617021276595,0.5319148936170213,99.05447693394798,0.0

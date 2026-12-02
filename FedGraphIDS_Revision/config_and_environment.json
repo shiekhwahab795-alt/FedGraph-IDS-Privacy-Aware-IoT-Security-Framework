@@ -1,0 +1,84 @@
+{
+  "CONFIG": {
+    "dataset": "CIC-IoT-2023 (CSV release, 169 files); BoT-IoT NOT used",
+    "benign_label": "BenignTraffic",
+    "target_total": 200000,
+    "chunk_size": 100000,
+    "split": "70/15/15 stratified (140,000 / 30,000 / 30,000)",
+    "k_neighbors": 10,
+    "hidden_dim": 128,
+    "embedding_dim": 64,
+    "lstm_layers": 2,
+    "dropout": 0.3,
+    "num_clients": 400,
+    "rounds": 20,
+    "local_steps": 30,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "fedprox_mu": 0.01,
+    "grad_clip_norm": 5.0,
+    "update_clip_norm": 1.0,
+    "dirichlet_alpha": 0.5,
+    "controlled_clients": 50,
+    "sweep_partitions": [
+      "iid",
+      1.0,
+      0.5,
+      0.1
+    ],
+    "participation_fractions": [
+      0.1,
+      0.25,
+      0.5
+    ],
+    "hetero_steps": [
+      5,
+      10,
+      20,
+      30
+    ],
+    "privacy_noise": [
+      0.005,
+      0.01,
+      0.02
+    ],
+    "dp_delta": 1e-05,
+    "corr_threshold": 0.9,
+    "eval_chunk": 1000,
+    "val_chunk": 5000,
+    "bandwidths_mbps": [
+      0.25,
+      1,
+      10,
+      100
+    ],
+    "zero_day_families": [
+      "Mirai",
+      "Recon",
+      "Spoofing"
+    ],
+    "fog_nodes_controlled": 5,
+    "fog_nodes_400": 20,
+    "malicious_frac": 0.2
+  },
+  "ENV": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "torch_geometric": "2.8.1",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "cuda": "13.0",
+    "device": "cuda",
+    "gpu": "Tesla T4",
+    "cpu_count": 2,
+    "ram_gb": 12.7,
+    "federated_framework": "custom single-process PyTorch simulation (no Flower)"
+  },
+  "SEED": 42
+}

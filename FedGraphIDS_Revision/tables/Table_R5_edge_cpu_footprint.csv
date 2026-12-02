@@ -1,0 +1,11 @@
+Measure,Value
+Hardware proxy,1 CPU thread of the x86_64 VM (not a physical IoT device)
+Client-sized subgraph,"350 records, 7 local edges"
+"Inference latency, whole subgraph (median ms)",9.67
+Inference latency per record (µs),27.61
+Throughput (records/s),36213
+"One local training round, 30 FedProx steps (s)",2.08
+Model parameters,"838,916"
+Model / update size fp32 (MiB),3.2
+"Model / update size fp16 (MiB, if quantised)",1.6
+Process RAM increase for model + local round (MiB),68.7

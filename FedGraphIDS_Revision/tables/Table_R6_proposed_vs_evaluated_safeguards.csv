@@ -1,0 +1,9 @@
+Safeguard,Status in this study
+Raw traffic records stay on the client,Implemented & evaluated (by construction of the simulation)
+Local gradient-norm clipping (5.0),"Implemented in all runs (optimisation stability, not privacy)"
+Client-update clipping (C=1.0),Evaluated only in this sensitivity study
+"Gaussian update perturbation σ∈{0.005,0.01,0.02}",Evaluated only in this sensitivity study; ε shows no meaningful DP
+Formal differential privacy with a useful ε,Not achieved — future work
+Secure aggregation,Not implemented — aggregator sees individual updates
+Coordinate-wise median aggregation vs label-flipping clients,Evaluated as a limited probe (§11.2)
+Robustness to model poisoning / backdoors / gradient inversion,Not evaluated — future work

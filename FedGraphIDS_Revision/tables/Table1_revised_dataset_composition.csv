@@ -1,0 +1,4 @@
+Split,Records,Benign,Attack,Attack classes present,DDoS,DoS,Mirai,Recon,Spoofing,Web-based,BruteForce,Protocol
+Training,140000,70000,70000,32,52187,12400,4074,549,727,51,12,"CIC-IoT-2023 only; class-balanced 200k sample; stratified 70/15/15; seed 42; binary (benign=0, attack=1)"
+Validation,30000,15000,15000,30,11217,2643,844,124,163,4,5,"CIC-IoT-2023 only; class-balanced 200k sample; stratified 70/15/15; seed 42; binary (benign=0, attack=1)"
+Test,30000,15000,15000,31,11160,2702,824,113,188,8,5,"CIC-IoT-2023 only; class-balanced 200k sample; stratified 70/15/15; seed 42; binary (benign=0, attack=1)"

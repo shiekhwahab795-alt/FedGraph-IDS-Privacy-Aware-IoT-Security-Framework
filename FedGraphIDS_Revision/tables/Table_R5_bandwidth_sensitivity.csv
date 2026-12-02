@@ -1,0 +1,5 @@
+Bandwidth (Mbps),"Transfer per client per round, fp32 (s)","Transfer per client per round, fp16 (s, estimate)",Est. round time with parallel clients (s) = mean local compute + fp32 transfer
+0.25,214.762496,107.381248,215.13340467284337
+1.0,53.690624,26.845312,54.06153267284337
+10.0,5.3690624,2.6845312,5.739971072843373
+100.0,0.53690624,0.26845312,0.9078149128433732

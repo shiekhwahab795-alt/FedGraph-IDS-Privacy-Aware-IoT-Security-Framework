@@ -1,0 +1,8 @@
+Statistic,Value
+Nodes,200000.0
+Directed edges,2000000.0
+k,10.0
+Edge label homophily (all edges),0.9895
+Edge label homophily (train→train edges),0.9899
+Expected homophily of a random graph (balanced classes),0.5
+Share of training nodes' kNN slots that point to val/test nodes,0.3

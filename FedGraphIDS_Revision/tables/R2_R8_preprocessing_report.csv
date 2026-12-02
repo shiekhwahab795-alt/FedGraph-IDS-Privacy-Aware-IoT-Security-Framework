@@ -1,0 +1,11 @@
+Step,Value,Note
+Features used by the model,46,all numeric CIC-IoT-2023 features; no categorical encoding required
+Empty columns removed,0,[]
+Missing values in raw features,0,
+"Infinite values (replaced by NaN, then train median)",0,
+Missing cells train/val/test after inf replacement,0/0/0,filled with TRAINING medians
+Imputation statistics fitted on,"training split only (140,000 rows)",assert passed
+StandardScaler fitted on,"training split only (140,000 rows)",assert passed
+Outlier removal (MAD),not applied,not part of the evaluated pipeline (manuscript corrected)
+BiLSTM imputation,not applied,not part of the evaluated pipeline (manuscript corrected)
+Correlation filtering,not applied to model input (redundancy analysis only),"effect quantified in the ablation, §8.2"
