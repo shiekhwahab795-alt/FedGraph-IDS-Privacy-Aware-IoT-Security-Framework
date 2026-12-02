@@ -19,23 +19,6 @@ Air University and National University of Computer and Emerging Sciences, Islama
 
 ---
 
-## Contents
-
-- [Overview](#overview)
-- [Key results](#key-results)
-- [Method](#method)
-- [Experimental configuration](#experimental-configuration)
-- [Reproducing the results](#reproducing-the-results)
-- [Manuscript to artefact map](#manuscript-to-artefact-map)
-- [Reviewer evidence index](#reviewer-evidence-index)
-- [Detailed findings](#detailed-findings)
-- [Environment](#environment)
-- [Data availability](#data-availability)
-- [Citation](#citation)
-- [Contact](#contact)
-
----
-
 ## Overview
 
 Centralized intrusion detection for IoT forwards raw traffic to one location, which exposes data, consumes bandwidth and scales poorly. **FedGraph-IDS** keeps traffic records on the clients and learns a shared detector through federated optimization:
