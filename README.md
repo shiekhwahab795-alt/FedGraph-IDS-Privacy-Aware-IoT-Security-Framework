@@ -3,8 +3,6 @@
 
 # Scalable and Privacy Aware Intrusion Detection for IoT Networks Using Federated Graph Learning
 
-**FedGraph-IDS: federated graph learning for binary intrusion detection in heterogeneous IoT networks**
-
 [![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.14-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![PyG](https://img.shields.io/badge/PyTorch%20Geometric-2.8-3C2179)](https://pyg.org/)
@@ -26,7 +24,6 @@ Air University and National University of Computer and Emerging Sciences, Islama
 - [Overview](#overview)
 - [Key results](#key-results)
 - [What the framework covers](#what-the-framework-covers)
-- [Architecture](#architecture)
 - [Method](#method)
 - [Experimental configuration](#experimental-configuration)
 - [Reproducing the results](#reproducing-the-results)
