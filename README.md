@@ -87,24 +87,6 @@ Each property is backed by a dedicated experiment, and the claims are worded acc
 | **Adaptability to new attacks** | leave-one-family-out training; per-family detection | generalizes to unseen floods; rare stealthy families are missed |
 | **Fog computing** | implemented two-level client → fog → cloud aggregation (Eq. 2a) | verified to reproduce flat aggregation exactly |
 
----
-
-## Architecture
-
-<p align="center">
-  <img src="docs/figures/Fig1_workflow.png" width="95%" alt="Research workflow"><br>
-  <em>Fig. 1. Research workflow: preprocessing, graph construction, federated client training, aggregation and evaluation.</em>
-</p>
-
-<p align="center">
-  <img src="docs/figures/Fig2_architecture.png" width="95%" alt="IoT, fog and cloud layers"><br>
-  <em>Fig. 2. IoT, fog and cloud layers. The fog tier performs optional fog-level aggregation.</em>
-</p>
-
-<p align="center">
-  <img src="docs/figures/Fig3_sequence.png" width="95%" alt="Sequence of one federated round"><br>
-  <em>Fig. 3. One federated training round between the IoT device (client), fog node and cloud server; repeated for R = 20 rounds.</em>
-</p>
 
 ---
 
