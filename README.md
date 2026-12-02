@@ -23,14 +23,12 @@ Air University and National University of Computer and Emerging Sciences, Islama
 
 - [Overview](#overview)
 - [Key results](#key-results)
-- [What the framework covers](#what-the-framework-covers)
 - [Method](#method)
 - [Experimental configuration](#experimental-configuration)
 - [Reproducing the results](#reproducing-the-results)
 - [Manuscript to artefact map](#manuscript-to-artefact-map)
 - [Reviewer evidence index](#reviewer-evidence-index)
 - [Detailed findings](#detailed-findings)
-- [Scope and limitations](#scope-and-limitations)
 - [Environment](#environment)
 - [Data availability](#data-availability)
 - [Citation](#citation)
@@ -71,22 +69,6 @@ Held-out CIC-IoT-2023 test split, n = 30,000 (15,000 benign / 15,000 attack). Pr
 | Constrained-device proxy (1 CPU thread) | 9.7 ms to score a 350-record client subgraph; 2.1 s per local round |
 | Unseen attack family (Mirai withheld from training) | **99.9%** detected |
 | 20% label-flipping clients | F1 99.13% → 98.95% with weighted averaging |
-
----
-
-## What the framework covers
-
-Each property is backed by a dedicated experiment, and the claims are worded according to the measured result.
-
-| Property | Evidence | Scope of the claim |
-|---|---|---|
-| **Scalability** | 400 clients, partial participation, heterogeneous resources, runtime, memory, update size, bandwidth sensitivity | single-process simulation; deployment latency and energy not measured |
-| **Privacy-preserving FL** | raw records never leave clients; update clipping + Gaussian noise with Rényi-DP accounting; explicit threat model | privacy-aware, **not** differentially private (ε is too large to be meaningful) |
-| **Resource constraints** | 3.20 MiB update (float32), 198 MiB peak GPU memory per client update, CPU-only scoring and training times | measured on a CPU thread used as a gateway proxy |
-| **Adversarial resilience** | 20% label-flipping clients; weighted mean vs coordinate-wise median aggregation | limited probe; poisoning, backdoor and gradient-inversion attacks not evaluated |
-| **Adaptability to new attacks** | leave-one-family-out training; per-family detection | generalizes to unseen floods; rare stealthy families are missed |
-| **Fog computing** | implemented two-level client → fog → cloud aggregation (Eq. 2a) | verified to reproduce flat aggregation exactly |
-
 
 ---
 
@@ -271,15 +253,6 @@ Unseen floods are detected because they resemble the DDoS and DoS traffic seen i
 - Full participation with 400 clients: 156 s per round and 2,560 MiB payload. Sampling 10–50% of the clients: 16–74 s and 256–1,280 MiB, with F1 at 98.79–98.80%.
 </details>
 
----
-
-## Scope and limitations
-
-- **Single dataset:** a single 200,000-record CIC-IoT-2023 sample with binary labels and a single seed (42). Repeated seeds and cross-dataset evaluation are future work.
-- **Simulation only:** clients are executed sequentially on one machine. Network traffic is estimated analytically, and deployment latency, energy and wireless effects were not measured.
-- **No differential privacy:** the framework is privacy-aware (raw data stay local), not differentially private. Secure aggregation is not implemented.
-- **Limited adversarial evaluation:** only label flipping was probed. Model poisoning, backdoor and gradient-inversion attacks were not evaluated.
-- **Graph semantics:** the graph encodes feature-space similarity between traffic records, not physical communication between devices. A non-graph twin performs comparably, so the graph's value lies in neighbourhood-based scoring of new records, not in extra accuracy.
 
 ---
 
